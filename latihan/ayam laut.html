@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portfolio Sirhan Muzaffar | Web Developer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <style>
+    :root {
+      --deep-blue: #0a2463;
+      --ocean-blue: #3e92cc;
+      --seafoam: #daffef;
+      --sand: #f4d35e;
+      --coral: #ff6b6b;
+    }
+    
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    body {
+      font-family: 'Poppins', sans-serif;
+      line-height: 1.6;
+      color: #333;
+      background-color: #f8f9fa;
+      background-image: linear-gradient(to bottom, rgba(218, 255, 239, 0.3), rgba(248, 249, 250, 1)), url('https://images.unsplash.com/photo-1505118380757-91f5f5632de0?q=80&w=1000');
+      background-attachment: fixed;
+      background-size: cover;
+    }
+    
+    header {
+      background: linear-gradient(135deg, var(--deep-blue), var(--ocean-blue));
+      color: white;
+      text-align: center;
+      padding: 3rem 1rem;
+      clip-path: polygon(0 0, 100% 0, 100% 85%, 0 100%);
+      margin-bottom: 2rem;
+    }
+    
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+    }
+    
+    header img {
+      border-radius: 50%;
+      border: 5px solid var(--seafoam);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+      transition: transform 0.3s ease;
+    }
+    
+    header img:hover {
+      transform: scale(1.05);
+    }
+    
+    section {
+      max-width: 1200px;
+      margin: 2rem auto;
+      padding: 2rem;
+      background-color: rgba(255, 255, 255, 0.9);
+      border-radius: 15px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+    
+    .tentang-saya {
+      background: linear-gradient(135deg, var(--ocean-blue), var(--deep-blue));
+      color: white;
+      margin-top: 20px;
+      padding: 30px;
+      border-radius: 15px;
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .tentang-saya::before {
+      content: "";
+      position: absolute;
+      top: -50%;
+      left: -50%;
+      width: 200%;
+      height: 200%;
+      background: url('https://www.transparenttextures.com/patterns/wavecut.png');
+      opacity: 0.1;
+      z-index: 0;
+    }
+    
+    .tentang-saya * {
+      position: relative;
+      z-index: 1;
+    }
+    
+    .tentang-saya a {
+      color: var(--sand);
+      text-decoration: none;
+      font-weight: 600;
+      transition: color 0.3s;
+    }
+    
+    .tentang-saya a:hover {
+      color: var(--seafoam);
+    }
+    
+    h2 {
+      color: var(--deep-blue);
+      margin-bottom: 1rem;
+      font-size: 2rem;
+      position: relative;
+      display: inline-block;
+    }
+    
+    h2::after {
+      content: "";
+      position: absolute;
+      bottom: -5px;
+      left: 0;
+      width: 50px;
+      height: 3px;
+      background-color: var(--coral);
+    }
+    
+    hr {
+      border: 0;
+      height: 2px;
+      background: linear-gradient(to right, transparent, var(--sand), transparent);
+      margin: 1rem 0;
+    }
+    
+    /* Galeri Proyek */
+    .project-gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 2rem;
+      margin-top: 2rem;
+    }
+    
+    figure {
+      background: white;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    
+    figure:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+    }
+    
+    figure img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-bottom: 3px solid var(--ocean-blue);
+    }
+    
+    figcaption {
+      padding: 1rem;
+      text-align: center;
+      background-color: var(--seafoam);
+      color: var(--deep-blue);
+      font-weight: 600;
+    }
+    
+    /* Form Kontak */
+    form {
+      max-width: 600px;
+      margin: 0 auto;
+    }
+    
+    label {
+      display: block;
+      margin-bottom: 0.5rem;
+      color: var(--deep-blue);
+      font-weight: 600;
+    }
+    
+    input, textarea {
+      width: 100%;
+      padding: 0.8rem;
+      border: 2px solid #ddd;
+      border-radius: 8px;
+      font-family: 'Poppins', sans-serif;
+      transition: border-color 0.3s;
+    }
+    
+    input:focus, textarea:focus {
+      outline: none;
+      border-color: var(--ocean-blue);
+    }
+    
+    button {
+      background-color: var(--ocean-blue);
+      color: white;
+      border: none;
+      padding: 0.8rem 2rem;
+      border-radius: 8px;
+      font-family: 'Poppins', sans-serif;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 0.3s, transform 0.2s;
+    }
+    
+    button:hover {
+      background-color: var(--deep-blue);
+      transform: translateY(-2px);
+    }
+    
+    /* Tabel Kontak */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 1rem;
+      background-color: white;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+    
+    th, td {
+      padding: 1rem;
+      text-align: left;
+      border-bottom: 1px solid #ddd;
+    }
+    
+    th {
+      background-color: var(--deep-blue);
+      color: white;
+    }
+    
+    tr:nth-child(even) {
+      background-color: rgba(62, 146, 204, 0.1);
+    }
+    
+    tr:hover {
+      background-color: rgba(62, 146, 204, 0.2);
+    }
+    
+    /* Footer */
+    footer {
+      background: linear-gradient(135deg, var(--deep-blue), var(--ocean-blue));
+      color: white;
+      text-align: center;
+      padding: 2rem;
+      margin-top: 3rem;
+      clip-path: polygon(0 15%, 100% 0, 100% 100%, 0 100%);
+    }
+    
+    /* Responsif */
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 2rem;
+      }
+      
+      section {
+        padding: 1.5rem;
+        margin: 1.5rem;
+      }
+      
+      .project-gallery {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero Section -->
+  <header>
+    <h1>Sirhan Muzaffar</h1>
+    <img src="sirhan.jpg" alt="Foto Sirhan" width="200" height="200"/>
+    <p>Web Developer | Ocean Enthusiast</p>
+  </header>
+  
+  <!-- About Me -->
+  <section class="tentang-saya">
+    <a href="https://www.instagram.com/sirhan_19z/?next=%2F" target="_blank">
+      <i class="fab fa-instagram"></i> @sirhan_19z
+    </a>
+    <h2>Tentang Saya</h2>
+    <hr>
+    <p>Saya adalah seorang pengembang web yang bersemangat membangun solusi digital yang berdampak. Seperti lautan yang tak pernah berhenti bergerak, saya selalu haus akan pengetahuan baru dalam teknologi web modern. Berpengalaman di berbagai proyek dengan berbagai teknologi terkini.</p>
+  </section>
+
+  <!-- Project Gallery -->
+  <section>
+    <h2>Galeri Proyek</h2>
+    <div class="project-gallery">
+      <figure>
+        <img src="project1.jpg" alt="Proyek 1"/>
+        <figcaption>Proyek Aplikasi Web</figcaption>
+      </figure>
+      <figure>
+        <img src="project2.jpg" alt="Proyek 2"/>
+        <figcaption>Desain Landing Page</figcaption>
+      </figure>
+      <figure>
+        <img src="project3.jpg" alt="Proyek 3"/>
+        <figcaption>Portal Berita Sekolah</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Contact Form -->
+  <section>
+    <h2>Kontak Saya</h2>
+    <form action="#" method="post">
+      <label for="nama">Nama:</label>
+      <input type="text" id="nama" name="nama" required>
+      
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" required>
+      
+      <label for="pesan">Pesan:</label>
+      <textarea id="pesan" name="pesan" rows="5" required></textarea>
+      
+      <button type="submit">
+        <i class="fas fa-paper-plane"></i> Kirim Pesan
+      </button>
+    </form>
+  </section>
+
+  <!-- List Contact -->
+  <section>
+    <h2>Daftar Kontak</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>No</th>
+          <th>Nama</th>
+          <th>Email</th>
+          <th>Pesan</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>1</td>
+          <td>Sirhan</td>
+          <td>sirhanmuzaffar2020@gmail.com</td>
+          <td>Halo, saya tertarik dengan karya Anda!</td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td>Client A</td>
+          <td>client@example.com</td>
+          <td>Bisakah kita berdiskusi tentang proyek baru?</td>
+        </tr>
+        <tr>
+          <td>3</td>
+          <td>Client B</td>
+          <td>another@example.com</td>
+          <td>Portfolio Anda mengesankan!</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Sirhan Muzaffar. Seluruh hak cipta dilindungi.</p>
+    <div style="margin-top: 1rem;">
+      <a href="#" style="color: var(--sand); margin: 0 10px;"><i class="fab fa-github"></i></a>
+      <a href="#" style="color: var(--sand); margin: 0 10px;"><i class="fab fa-linkedin"></i></a>
+      <a href="#" style="color: var(--sand); margin: 0 10px;"><i class="fab fa-twitter"></i></a>
+    </div>
+  </footer>
+
+</body>
+</html>

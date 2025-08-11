@@ -1,0 +1,147 @@
+
+/* hero section */
+.contoh{
+text-align: center;
+background: linear-gradient(to right, yellow, orange);
+ padding: 40px;
+}
+
+.contoh img {
+  border-radius: 200px;
+  height: 300px;
+  width: 300px;
+  box-shadow: 4px 4px 15px rgba(0, 0, 0, 0.5);
+}
+
+/* project galeri */
+.text1{
+  display: flex;
+  padding-top: 30px;
+  background: linear-gradient(to right, yellow, orange);
+  margin-top: 20px;
+}
+.text1 img{
+border-radius: 20px;
+}
+
+
+
+.galeri-proyek{
+display: flex;
+flex-wrap: wrap;
+justify-content: center;
+text-align: center;
+
+}
+
+
+/* contact form */
+
+
+    .copilot {
+      background-color: #fff174;
+      max-width: 500px;
+      margin: 50px auto;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+      justify-content: center;
+      text-align: center;
+    }
+
+    h2 {
+      text-align: center;
+      color: #8f7a00;
+    }
+
+    label {
+     
+      font-weight: bold;
+      color: #837800;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    textarea {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 20px;
+      border: 2px solid #c6bc47;
+      border-radius: 8px;
+      box-sizing: border-box;
+      font-size: 16px;
+    }
+
+    button {
+      background-color: #ffd700;
+      color: #000;
+      padding: 12px 20px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      font-size: 16px;
+      width: 100%;
+      transition: background-color 0.3s ease;
+    }
+
+    button:hover {
+      background-color: #716600;
+    }
+
+
+
+
+
+    
+
+
+/* list contact */
+    body {
+      
+      background-color: #fff8dc;
+      margin: 0;
+      padding: 0;
+    }
+
+    .table {
+      max-width: 800px;
+      margin: 50px auto;
+      background-color: #fffacd; 
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background-color: #ffffe0; /* light yellow */
+    }
+
+    th, td {
+      border: 1px solid #c1b100;
+      padding: 12px 16px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #ffd700; /* gold */
+      color: black;
+    }
+
+    tr:nth-child(even) {
+      background-color: #fff8b0;
+    }
+
+    tr:hover {
+      background-color: #b5a300;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #f5deb3;
+      color: #030000;
+      margin-top: 50px;
+      font-size: 14px;
+    }
